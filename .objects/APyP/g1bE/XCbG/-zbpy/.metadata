@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Email Address of Reques…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-zbpy5pJ0UWZ42_kANdK1A",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/-zbpy5pJ0UWZ42_kANdK1A",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/XCbGUAAjCUKmgd9hM0J27w",
+  "Created": "2026-12-13T05:21:57.2646547Z",
+  "Updated": "2026-12-13T05:21:57.2646547Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

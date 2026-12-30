@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Rpa Challenge and 9 morepages - Work - M",
+  "Type": "Screen",
+  "Id": "32OuNc8_7EqLwGMnNWQtYw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/32OuNc8_7EqLwGMnNWQtYw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/SmuGBdoBqUG0ji6AHR-z_Q",
+  "Created": "2026-12-30T07:35:50.0546088Z",
+  "Updated": "2026-12-30T07:35:50.0546088Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

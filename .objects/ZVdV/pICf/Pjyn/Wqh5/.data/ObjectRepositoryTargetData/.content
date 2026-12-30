@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SjPbpYS9DkiDgPC43bm4nA" Reference="7yf4BG7WbEiAKyKUM9WYpg/Wqh5sQ6WTkOw8jXaHWhgZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="Xn4mJORVD0CGwAufwtC6aw" DesignTimeRectangle="201, 416, 1539, 49" DesignTimeScaleFactor="1.3499999046325684" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='OL' type='' class='breadcrumb' aaname='                                                                                                                                                                                                                                                                                                   ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c255261c-badd-425b-a9b6-7d9d645546e2" Reference="7yf4BG7WbEiAKyKUM9WYpg/Wqh5sQ6WTkOw8jXaHWhgZg" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' title='ACME System 1 - Log In' /&gt;&quot;, BrowserName)]" SearchSteps="FuzzySelector" Version="V7" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="201, 322, 1539, 67" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='page-header' aaname='                                                                                                                                                                                     Login                                                         ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Login' /&gt;" Guid="0c27e1b9-31a7-4274-b2b1-f5f5e47c2c56" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="25df3728fd81c337024bce1da1ca1f4f.jpg" xmlns="">0TG3gNSAZ70iDACxgFsjVlQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

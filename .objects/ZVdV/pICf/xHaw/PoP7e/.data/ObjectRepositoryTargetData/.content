@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-Psv7Mdn10aDfAFJWSxXXg" Reference="7yf4BG7WbEiAKyKUM9WYpg/PoP7eIFvr0irwbSdiCQ7uQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/update/111819758" ContentHash="HefUM_kg0ECQjv6ecnmmPA" DesignTimeRectangle="74, 827, 295, 35" DesignTimeScaleFactor="1.3499999046325684" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Completed' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Completed' tag='A' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Completed' /&gt;" Guid="a8b9cdeb-4dcf-4380-a688-34a86518bc99" Reference="7yf4BG7WbEiAKyKUM9WYpg/PoP7eIFvr0irwbSdiCQ7uQ" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' htmlwindowname='WI-Update' title='ACME System 1' /&gt;&quot;, BrowserName)]" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="e6b165f3b7210f567842fc2e2e9b9911.jpg" xmlns="">07M-XKrx0kUSOCXsXPLacng</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Show Excluding",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "duvHCIk1JE-VEnQJATmRNw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/duvHCIk1JE-VEnQJATmRNw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:43.4103737Z",
+  "Updated": "2026-12-14T07:36:43.4103737Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

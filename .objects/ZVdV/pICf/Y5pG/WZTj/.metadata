@@ -1,0 +1,16 @@
+﻿{
+  "Name": "ResetTestData",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "WZTjXb5Z_EewQeBpOSX4wA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/WZTjXb5Z_EewQeBpOSX4wA",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Y5pGyisyN0yaK2EfURw7Qg",
+  "Created": "2026-12-12T15:58:16.6944024Z",
+  "Updated": "2026-12-12T16:00:02.9592732Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

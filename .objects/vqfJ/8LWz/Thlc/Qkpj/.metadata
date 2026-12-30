@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Split Deposit",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "Qkpj28uJT0GkyvtHC-9UsQ",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/Qkpj28uJT0GkyvtHC-9UsQ",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:40.8602856Z",
+  "Updated": "2026-12-14T07:36:40.8602856Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

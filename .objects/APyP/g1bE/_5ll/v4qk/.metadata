@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ResultMessage",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "v4qkSgUEHkOUtJU0nxY9vA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/v4qkSgUEHkOUtJU0nxY9vA",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/_5llKO5eEEKQd5qT2rAemw",
+  "Created": "2026-12-12T16:33:56.3469835Z",
+  "Updated": "2026-12-12T16:33:56.3469835Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

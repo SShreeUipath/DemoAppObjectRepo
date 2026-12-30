@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bOAXHbfLtUio7011aR_pNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="58, 350, 207, 114" DesignTimeScaleFactor="1.5" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Use Amount' role='radio button' /&gt;" Guid="0113d9f2-fe43-4757-bd3c-6cb7a24e51ac" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="87, 349, 98, 24" ElementType="Text" FuzzySelectorArgument="&lt;ctrl name='Use Amount' role='radio button' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Use Amount' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Use Amount' /&gt;" Guid="1ec9d5a7-a4af-4dfc-a7d4-c6f428d646c3" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset Position="TopLeft" X="10" Y="11" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="1f7773b50acf74c83f50456abd04482f.jpg" xmlns="">0ZbJh-i11e0WsI_i_tfImVw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

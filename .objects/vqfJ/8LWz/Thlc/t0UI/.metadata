@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Withdrawal",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "t0UITytOeEuPsG6O_YzRwQ",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/t0UITytOeEuPsG6O_YzRwQ",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:40.5585053Z",
+  "Updated": "2026-12-14T07:36:40.5585053Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

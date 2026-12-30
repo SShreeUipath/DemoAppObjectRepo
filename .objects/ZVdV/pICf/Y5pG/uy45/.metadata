@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Dashboard",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "uy45Xh1QAU-F53PlBk5vBA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/uy45Xh1QAU-F53PlBk5vBA",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Y5pGyisyN0yaK2EfURw7Qg",
+  "Created": "2026-12-12T15:54:09.2061304Z",
+  "Updated": "2026-12-12T15:54:09.2061304Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

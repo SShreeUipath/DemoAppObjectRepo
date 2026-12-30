@@ -1,0 +1,14 @@
+﻿{
+  "Name": "ACME System 1 - Log In app",
+  "Type": "App",
+  "Id": "ZVdVbjzmKE-Bv9LTgZKeXA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/ZVdVbjzmKE-Bv9LTgZKeXA",
+  "Created": "2026-12-12T15:54:07.0289138Z",
+  "Updated": "2026-12-30T06:57:46.965381Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

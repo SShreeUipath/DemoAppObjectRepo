@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XJ7wcCB97Ey3ZdGVP3FkHQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="52, 404, 209, 23" DesignTimeScaleFactor="1.5" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Reverse Denomination' role='check box' /&gt;" Guid="7223d261-5bc1-4e41-ab7f-5950027c4682" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="82, 403, 179, 24" ElementType="Text" FuzzySelectorArgument="&lt;ctrl name='Reverse Denomination' role='check box' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Reverse Denomination' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Reverse Denomination' /&gt;" Guid="b7779909-a623-48a8-a764-ca6582c1f309" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset Position="TopLeft" X="12" Y="10" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="cc58a9578cd78b62ca4a4793cb22ca24.jpg" xmlns="">0TQzLiQRF70qJ_wOkCTTyNg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

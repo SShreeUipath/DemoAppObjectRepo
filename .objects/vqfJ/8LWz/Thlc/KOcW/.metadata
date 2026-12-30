@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Reverse Denomination",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "KOcWt8E2Qk6dEAPgIl5cBA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/KOcWt8E2Qk6dEAPgIl5cBA",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:41.6995413Z",
+  "Updated": "2026-12-14T07:36:41.6995413Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

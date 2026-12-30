@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="flY2iSVMJkW_iHc_ljUBoA" Reference="7yf4BG7WbEiAKyKUM9WYpg/J0AJqmJGjkGUc-Hfv0Cs6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="8s6iqPSvgEuC_lpM1Sbg2A" DesignTimeRectangle="1642, 201, 107, 67" DesignTimeScaleFactor="1.3499999046325684" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Log Out' parentid='bs-example-navbar-collapse-1' tag='A' /&gt;" Guid="78c9a480-ad63-4e47-a7df-b7b080cf808a" Reference="7yf4BG7WbEiAKyKUM9WYpg/J0AJqmJGjkGUc-Hfv0Cs6Q" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' title='ACME System 1 - Dashboard' /&gt;&quot;, BrowserName)]" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d9f941ca52291d4a867cedce2c35691a.jpg" xmlns="">0zEpTP02ijUCKcD3TiVtC7w</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

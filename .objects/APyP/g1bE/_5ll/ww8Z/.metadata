@@ -1,0 +1,13 @@
+﻿{
+  "Name": "DetailedMessage",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ww8Zr6-V4EONpC-CMTWBwg",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/ww8Zr6-V4EONpC-CMTWBwg",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/_5llKO5eEEKQd5qT2rAemw",
+  "Created": "2026-12-12T16:33:56.4192966Z",
+  "Updated": "2026-12-12T16:33:56.4192966Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

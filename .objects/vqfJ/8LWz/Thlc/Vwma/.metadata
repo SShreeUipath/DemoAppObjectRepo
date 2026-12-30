@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Eliminate $2",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "VwmaPPwURE2pg4gO2-iqHw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/VwmaPPwURE2pg4gO2-iqHw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:41.8651019Z",
+  "Updated": "2026-12-14T07:36:41.8651019Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

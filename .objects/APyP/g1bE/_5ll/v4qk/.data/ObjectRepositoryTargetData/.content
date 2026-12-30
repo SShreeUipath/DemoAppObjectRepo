@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ppfZyZuhOkCAvkBOTAzq4w" Reference="7yf4BG7WbEiAKyKUM9WYpg/v4qkSgUEHkOUtJU0nxY9vA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="nTVXjR_vskmF8ebnXT4meg" DesignTimeRectangle="385, 438, 1149, 156" DesignTimeScaleFactor="1.3499999046325684" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="0d91ad89-d2a7-4497-a6c6-3c9430edbbd2" Reference="7yf4BG7WbEiAKyKUM9WYpg/v4qkSgUEHkOUtJU0nxY9vA" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' title='UiBank-Loan result' /&gt;&quot;, BrowserName)]" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="77aa71519cad96016e9fcfd8301a472e.jpg" xmlns="">0HUorBJ03gEuHwfZR8FkR_w</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

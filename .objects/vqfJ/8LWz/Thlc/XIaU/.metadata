@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Enable training tip",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "XIaUyk1IKUSNKjJroDRpNw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/XIaUyk1IKUSNKjJroDRpNw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:43.1331562Z",
+  "Updated": "2026-12-14T07:36:43.1331562Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

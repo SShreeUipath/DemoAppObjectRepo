@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Loans",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kkwZBN0G4k2YrAAwLEOt1w",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/kkwZBN0G4k2YrAAwLEOt1w",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/72GVnukSpk-vIXWu0nWH_A",
+  "Created": "2026-12-13T05:15:11.6035025Z",
+  "Updated": "2026-12-13T05:15:11.6035025Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

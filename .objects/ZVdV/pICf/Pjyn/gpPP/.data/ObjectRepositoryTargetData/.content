@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0vMK10H3Q0asaRHYJIgdDQ" Reference="7yf4BG7WbEiAKyKUM9WYpg/gpPP_iMumU6CIzem7LKfSw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="HM53-Ei540uCxX_gy1nGMQ" DesignTimeRectangle="618, 823, 105, 45" DesignTimeScaleFactor="1.3499999046325684" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                                 Register                             ' tag='A' /&gt;" Guid="908e30cb-84a7-4b9b-9a26-72a3fd5205c8" Reference="7yf4BG7WbEiAKyKUM9WYpg/gpPP_iMumU6CIzem7LKfSw" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' title='ACME System 1 - Log In' /&gt;&quot;, BrowserName)]" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="072a97fb45efaeda38f6b00a9db02aaf.jpg" xmlns="">0Ceqo6R9ktEiR_T1FxwIypA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

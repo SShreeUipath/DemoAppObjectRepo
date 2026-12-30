@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Age",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "3SjE71Q96U6I10K0nPCoVw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/3SjE71Q96U6I10K0nPCoVw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/XCbGUAAjCUKmgd9hM0J27w",
+  "Created": "2026-12-13T05:21:56.4009146Z",
+  "Updated": "2026-12-13T05:21:56.4009146Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

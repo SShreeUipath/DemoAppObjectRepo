@@ -1,0 +1,13 @@
+﻿{
+  "Name": "$0.00",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "3nXhEKaQoU-19utUT7Jb9g",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/3nXhEKaQoU-19utUT7Jb9g",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:41.9643989Z",
+  "Updated": "2026-12-14T07:36:41.9643989Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

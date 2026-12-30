@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Enable additional icon",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "scCQTtAVC02qBGrSn1tVcQ",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/scCQTtAVC02qBGrSn1tVcQ",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:43.2197183Z",
+  "Updated": "2026-12-14T07:36:43.2197183Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

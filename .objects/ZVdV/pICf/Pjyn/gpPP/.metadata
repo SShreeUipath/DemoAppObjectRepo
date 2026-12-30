@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Register",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "gpPP_iMumU6CIzem7LKfSw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/gpPP_iMumU6CIzem7LKfSw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/PjynJp4MHESSzdMZXW3rEg",
+  "Created": "2026-12-12T15:54:08.9438707Z",
+  "Updated": "2026-12-12T15:54:08.9438707Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

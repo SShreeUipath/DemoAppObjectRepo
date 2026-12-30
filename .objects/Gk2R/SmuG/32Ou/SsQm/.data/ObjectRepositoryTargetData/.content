@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="c43wdInx1kePjSulpZ9aLw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 0, 0" ElementType="InputBox" FullSelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge'/&gt;&lt;webctrl tag='INPUT'/&gt;" FuzzySelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge'/&gt;&lt;webctrl tag='INPUT'/&gt;" Guid="5a729c15-6cb5-47b4-8057-c151ed1b623f" SearchSteps="Selector, FuzzySelector">
+      <imageRef attrName="InformativeScreenshot" originalValue="f89e87df40054ccf8e0abec9179824bd.png" xmlns="">0MRhW6mcvakKRFr0XMtUMQA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

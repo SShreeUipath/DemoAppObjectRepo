@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Close",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0rXE8k7a5Uejtb5VQkv4JQ",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/0rXE8k7a5Uejtb5VQkv4JQ",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:40.3760333Z",
+  "Updated": "2026-12-14T07:36:40.3760333Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

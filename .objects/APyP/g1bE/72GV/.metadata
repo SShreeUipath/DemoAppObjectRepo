@@ -1,0 +1,15 @@
+﻿{
+  "Name": "UiBank-Welcome",
+  "Type": "Screen",
+  "Id": "72GVnukSpk-vIXWu0nWH_A",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/72GVnukSpk-vIXWu0nWH_A",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/g1bEZr6KEUChgFQEYIYFxw",
+  "Created": "2026-12-13T05:15:11.5861806Z",
+  "Updated": "2026-12-13T05:16:02.5663879Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Maximize",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "CJAwfJj5a0K9XJrAHjHS3g",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/CJAwfJj5a0K9XJrAHjHS3g",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:40.2633069Z",
+  "Updated": "2026-12-14T07:36:40.2633069Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

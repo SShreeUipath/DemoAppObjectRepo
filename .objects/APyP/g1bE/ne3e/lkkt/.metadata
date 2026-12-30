@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Apply For A Loan",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "lkktW4EA6EybR6MB5P-1jQ",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/lkktW4EA6EybR6MB5P-1jQ",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/ne3enhHR60ODy9V1Jnr3_g",
+  "Created": "2026-12-12T16:25:40.5922458Z",
+  "Updated": "2026-12-12T16:25:40.5922458Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

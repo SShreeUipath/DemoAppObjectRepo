@@ -1,0 +1,15 @@
+﻿{
+  "Name": "ACME System 1 - Dashboard",
+  "Type": "Screen",
+  "Id": "Y5pGyisyN0yaK2EfURw7Qg",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/Y5pGyisyN0yaK2EfURw7Qg",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/pICfflz_C0aEXzfS17eGCQ",
+  "Created": "2026-12-12T15:54:09.0336061Z",
+  "Updated": "2026-12-30T06:52:35.4975131Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

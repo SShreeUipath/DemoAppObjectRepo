@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="W5s5X3eoo0u2bsRXpCKUHA" Reference="7yf4BG7WbEiAKyKUM9WYpg/hBdWu4E-5U6HDmk3ur0-FQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="4RdB7asWSUWelPEHicqKbA" DesignTimeRectangle="1369, 238, 148, 58" DesignTimeScaleFactor="1.3499999046325684" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='dropdownMenuLink' tag='A' /&gt;" Guid="33e14097-f964-4df8-94c8-c75ab1111a8e" Reference="7yf4BG7WbEiAKyKUM9WYpg/hBdWu4E-5U6HDmk3ur0-FQ" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' title='UiBank-Welcome' /&gt;&quot;, BrowserName)]" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="35de0b481f21f081b304e46de6c67b41.jpg" xmlns="">0jllqM-GQtUSQpZ57dU-YxQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "unchecked",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "AAODaW6EnkObSSyx8xqsDw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/AAODaW6EnkObSSyx8xqsDw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/PjynJp4MHESSzdMZXW3rEg",
+  "Created": "2026-12-12T15:54:07.7017674Z",
+  "Updated": "2026-12-12T15:54:07.7017674Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

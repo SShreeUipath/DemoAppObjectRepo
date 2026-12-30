@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6GqL0KEEoESgUhs99NnsWw" Reference="7yf4BG7WbEiAKyKUM9WYpg/kkwZBN0G4k2YrAAwLEOt1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="507w-hZ0NkOLL2NT6Zx7Mg" DesignTimeRectangle="1370, 338, 214, 43" DesignTimeScaleFactor="1.3499999046325684" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='dropdown-item' tag='A' /&gt;" Guid="8e8902f6-d579-4240-b770-7917e7c6f176" Reference="7yf4BG7WbEiAKyKUM9WYpg/kkwZBN0G4k2YrAAwLEOt1w" ScopeSelectorArgument="[string.Format(&quot;&lt;html app='{0}' title='UiBank-Welcome' /&gt;&quot;, BrowserName)]" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="a30e8d5ff9e33dc8e1cee50b1f267bb7.jpg" xmlns="">0r5U1kE6wMUulxgS960hGzg</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="msedge.exe" Name="BrowserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

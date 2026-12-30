@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Graphical label",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "cNShye_V6Eq1eVRcuzg_-w",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/cNShye_V6Eq1eVRcuzg_-w",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:42.044846Z",
+  "Updated": "2026-12-14T07:36:42.044846Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

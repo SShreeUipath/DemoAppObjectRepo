@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Cancel",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "LNA_N1yi0EKDYKFOKKEmJA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/LNA_N1yi0EKDYKFOKKEmJA",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:43.5893508Z",
+  "Updated": "2026-12-14T07:36:43.5893508Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

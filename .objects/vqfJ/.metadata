@@ -1,0 +1,11 @@
+﻿{
+  "Name": "DoubleUI app",
+  "Type": "App",
+  "Id": "vqfJ2oZXY0q-aUWoKNRu2A",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/vqfJ2oZXY0q-aUWoKNRu2A",
+  "Created": "2026-12-14T07:36:39.8173575Z",
+  "Updated": "2026-12-14T07:36:39.8173575Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

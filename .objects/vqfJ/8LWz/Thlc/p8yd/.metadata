@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Accept",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "p8ydmnNN60CmgVy-hKd2LQ",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/p8ydmnNN60CmgVy-hKd2LQ",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:43.6890855Z",
+  "Updated": "2026-12-14T07:36:43.6890855Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

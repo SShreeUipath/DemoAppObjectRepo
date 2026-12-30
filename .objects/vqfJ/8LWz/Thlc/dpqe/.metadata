@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Use Amount",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "dpqeN7vSOkGGo_QDk4219A",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/dpqeN7vSOkGGo_QDk4219A",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:41.3958236Z",
+  "Updated": "2026-12-14T07:36:41.3958236Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

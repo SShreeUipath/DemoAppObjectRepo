@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Use Cash Count",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "yV-0c62n9UeULhL0TvVwTA",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/yV-0c62n9UeULhL0TvVwTA",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:41.1068119Z",
+  "Updated": "2026-12-14T07:36:41.1068119Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

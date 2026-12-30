@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Log Out",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "J0AJqmJGjkGUc-Hfv0Cs6Q",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/J0AJqmJGjkGUc-Hfv0Cs6Q",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Y5pGyisyN0yaK2EfURw7Qg",
+  "Created": "2026-12-12T15:54:09.1296663Z",
+  "Updated": "2026-12-12T15:54:09.1296663Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "UiBank WebApp",
+  "Type": "App",
+  "Id": "APyPxFA1uU6-dID_Vj_Fzg",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/APyPxFA1uU6-dID_Vj_Fzg",
+  "Created": "2026-12-12T16:25:38.3479561Z",
+  "Updated": "2026-12-12T16:33:55.8524333Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

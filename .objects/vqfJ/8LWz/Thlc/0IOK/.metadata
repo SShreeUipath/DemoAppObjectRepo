@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Deposit",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "0IOKLWtVj0Ct6mBPgTOLWw",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/0IOKLWtVj0Ct6mBPgTOLWw",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:40.4616157Z",
+  "Updated": "2026-12-14T07:36:40.4616157Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

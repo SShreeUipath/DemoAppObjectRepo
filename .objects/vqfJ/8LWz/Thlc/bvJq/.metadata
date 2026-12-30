@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Cash Count",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bvJqbRTCIEC2KLKxZVzlXg",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/bvJqbRTCIEC2KLKxZVzlXg",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:41.0302555Z",
+  "Updated": "2026-12-14T07:36:41.0302555Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

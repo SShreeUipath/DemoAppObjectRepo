@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Change window title",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "Vwi9RTTEa0quRoMVImF67w",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/Vwi9RTTEa0quRoMVImF67w",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/Thlc-8lTy0a4OKf1ZZqFxQ",
+  "Created": "2026-12-14T07:36:43.3103022Z",
+  "Updated": "2026-12-14T07:36:43.3103022Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

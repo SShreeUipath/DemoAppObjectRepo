@@ -1,0 +1,12 @@
+﻿{
+  "Name": "UiBank-Loan Apply",
+  "Type": "Screen",
+  "Id": "XCbGUAAjCUKmgd9hM0J27w",
+  "Reference": "7yf4BG7WbEiAKyKUM9WYpg/XCbGUAAjCUKmgd9hM0J27w",
+  "ParentRef": "7yf4BG7WbEiAKyKUM9WYpg/g1bEZr6KEUChgFQEYIYFxw",
+  "Created": "2026-12-13T05:21:55.7744752Z",
+  "Updated": "2026-12-13T05:21:55.7744752Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
