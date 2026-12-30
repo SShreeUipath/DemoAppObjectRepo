@@ -1,0 +1,6 @@
+{
+  "Name": "ObjectRepositoryOfDemoApp",
+  "ProjectType": "Library",
+  "Description": "Acme,Uibank, double ui...........",
+  "MainFile": "NewActivity.xaml"
+}
